@@ -1,14 +1,13 @@
 class Solution {
     public int firstMatchingIndex(String s) {
-        int n = s.length(), answer = -1;
+        int n = s.length();
 
         for (int i = 0; i < n / 2 + 1; i++) {
             if (s.charAt(i) == s.charAt(n - i - 1)) {
-                answer = i;
-                break;
+                return i;
             }
         }
 
-        return answer;
+        return -1;
     }
 }

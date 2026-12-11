@@ -1,30 +1,25 @@
 class Solution {
     public boolean canMakeSubsequence(String s, String t) {
-        int n = s.length(), m = t.length();
-        int[] pre = new int[n + 1];
-        int[] suf = new int[n + 1];
-
-        Arrays.fill(pre, m + 1);
-        Arrays.fill(suf, -1);
-
-        pre[0] = 0;
-
-        for (int i = 0, j = 0; i < m && j < n; i++) {
-            if (t.charAt(i) == s.charAt(j)) {
-                pre[++j] = i + 1;
-            }
+        if (s.length() > t.length()) {
+            return false;
         }
 
-        suf[n] = m;
-
-        for (int i = m - 1, j = n; i >= 0 && j > 0; i--) {
-            if (t.charAt(i) == s.charAt(j - 1)) {
-                suf[--j] = i;
+        int i = 0, j = 0, m = s.length();
+        
+        for (int k = 0; k < t.length(); k++) {
+            char ch = t.charAt(k);
+            
+            if (s.charAt(i) == ch) {
+                i++;
             }
-        }
 
-        for (int i = 0; i < n; i++) {
-            if (pre[i] < suf[i + 1]) {
+            i = Math.max(i, j + 1);
+
+            if (s.charAt(j) == ch) {
+                j++;
+            }
+
+            if (i == m || j == m) {
                 return true;
             }
         }

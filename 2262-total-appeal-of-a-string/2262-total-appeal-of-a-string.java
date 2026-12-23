@@ -1,11 +1,20 @@
 class Solution {
     public long appealSum(String s) {
-        long answer = 0, cur = 0, prev[] = new long[26];
+        int n = s.length();
+        int[] last = new int[26];
 
-        for (int i = 0; i < s.length(); i++) {
-            cur += i + 1 - prev[s.charAt(i) - 'a'];
-            prev[s.charAt(i) - 'a'] = i + 1;
-            answer += cur;
+        Arrays.fill(last, -1);
+
+        long dp = 0;
+        long answer = 0;
+
+        for (int i = 0; i < n; i++) {
+            int c = s.charAt(i) - 'a';
+            int p = last[c];
+            
+            dp = dp + i - p;
+            answer += dp;
+            last[c] = i;
         }
 
         return answer;

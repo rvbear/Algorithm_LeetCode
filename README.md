@@ -305,6 +305,7 @@ Practice Algorithm with LeetCode
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rvbear/Algorithm_LeetCode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rvbear/Algorithm_LeetCode/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/rvbear/Algorithm_LeetCode/tree/main/0486-predict-the-winner/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/rvbear/Algorithm_LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0788-rotated-digits](https://github.com/rvbear/Algorithm_LeetCode/tree/main/0788-rotated-digits/) | Medium |
 | [0836-rectangle-overlap](https://github.com/rvbear/Algorithm_LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/rvbear/Algorithm_LeetCode/tree/main/0877-stone-game/) | Medium |
@@ -704,6 +705,7 @@ Practice Algorithm with LeetCode
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/rvbear/Algorithm_LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/rvbear/Algorithm_LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rvbear/Algorithm_LeetCode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/rvbear/Algorithm_LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -749,6 +751,7 @@ Practice Algorithm with LeetCode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/rvbear/Algorithm_LeetCode/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0672-bulb-switcher-ii](https://github.com/rvbear/Algorithm_LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/rvbear/Algorithm_LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/rvbear/Algorithm_LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rvbear/Algorithm_LeetCode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -788,6 +791,7 @@ Practice Algorithm with LeetCode
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/rvbear/Algorithm_LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/rvbear/Algorithm_LeetCode/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/rvbear/Algorithm_LeetCode/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/rvbear/Algorithm_LeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
